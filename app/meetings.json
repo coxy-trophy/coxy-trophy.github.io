@@ -1,51 +1,6 @@
 {
- "generated": "2026-12-04T04:15:03.316933+00:00",
+ "generated": "2026-12-07T13:21:05.213297+00:00",
  "weeks": [
-  {
-   "monday": "2026-11-23",
-   "dates": "November 23-29",
-   "midweek": {
-    "title": "Midweek Meeting",
-    "subtitle": "Lamentations 3-5",
-    "songs": [
-     {
-      "label": "Opening song",
-      "number": 158
-     },
-     {
-      "label": "Middle song",
-      "number": 109
-     },
-     {
-      "label": "Closing song",
-      "number": 74
-     }
-    ],
-    "videos": [
-     {
-      "pub": "jwb-130",
-      "issue": null,
-      "track": 5,
-      "title": "Comfort for the Caregiver"
-     }
-    ]
-   },
-   "weekend": {
-    "title": "Weekend Meeting",
-    "subtitle": "How the Priesthood Reveals Jehovah’s Love",
-    "songs": [
-     {
-      "label": "Watchtower Study",
-      "number": 107
-     },
-     {
-      "label": "Closing song",
-      "number": 16
-     }
-    ],
-    "videos": []
-   }
-  },
   {
    "monday": "2026-11-30",
    "dates": "November 30–December 6",
@@ -214,6 +169,51 @@
      {
       "label": "Closing song",
       "number": 161
+     }
+    ],
+    "videos": []
+   }
+  },
+  {
+   "monday": "2026-12-28",
+   "dates": "December 28, 2026–January 3, 2027",
+   "midweek": {
+    "title": "Midweek Meeting",
+    "subtitle": "Ezekiel 9-10",
+    "songs": [
+     {
+      "label": "Opening song",
+      "number": 119
+     },
+     {
+      "label": "Middle song",
+      "number": 60
+     },
+     {
+      "label": "Closing song",
+      "number": 135
+     }
+    ],
+    "videos": [
+     {
+      "pub": "jwb-115",
+      "issue": null,
+      "track": 7,
+      "title": "Our History in Motion​—Teaching Through Film and Video"
+     }
+    ]
+   },
+   "weekend": {
+    "title": "Weekend Meeting",
+    "subtitle": "Examine the Scriptures Daily",
+    "songs": [
+     {
+      "label": "Watchtower Study",
+      "number": 162
+     },
+     {
+      "label": "Closing song",
+      "number": 94
      }
     ],
     "videos": []
