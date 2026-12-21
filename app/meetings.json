@@ -1,44 +1,6 @@
 {
- "generated": "2026-12-17T09:47:15.426739+00:00",
+ "generated": "2026-12-21T10:31:24.410812+00:00",
  "weeks": [
-  {
-   "monday": "2026-12-07",
-   "dates": "December 7-13",
-   "midweek": {
-    "title": "Midweek Meeting",
-    "subtitle": "Ezekiel 3-4",
-    "songs": [
-     {
-      "label": "Opening song",
-      "number": 71
-     },
-     {
-      "label": "Middle song",
-      "number": 161
-     },
-     {
-      "label": "Closing song",
-      "number": 7
-     }
-    ],
-    "videos": []
-   },
-   "weekend": {
-    "title": "Weekend Meeting",
-    "subtitle": "Show Yourself Thankful​—Why and How?",
-    "songs": [
-     {
-      "label": "Watchtower Study",
-      "number": 46
-     },
-     {
-      "label": "Closing song",
-      "number": 139
-     }
-    ],
-    "videos": []
-   }
-  },
   {
    "monday": "2026-12-14",
    "dates": "December 14-20",
@@ -207,6 +169,51 @@
      {
       "label": "Closing song",
       "number": 159
+     }
+    ],
+    "videos": []
+   }
+  },
+  {
+   "monday": "2027-01-11",
+   "dates": "January 11-17",
+   "midweek": {
+    "title": "Midweek Meeting",
+    "subtitle": "Ezekiel 13-14",
+    "songs": [
+     {
+      "label": "Opening song",
+      "number": 39
+     },
+     {
+      "label": "Middle song",
+      "number": 56
+     },
+     {
+      "label": "Closing song",
+      "number": 98
+     }
+    ],
+    "videos": [
+     {
+      "pub": "jwb-088",
+      "issue": null,
+      "track": 6,
+      "title": "My Teen Life​—Who Am I?"
+     }
+    ]
+   },
+   "weekend": {
+    "title": "Weekend Meeting",
+    "subtitle": "“Shepherds Who Will Really Shepherd”",
+    "songs": [
+     {
+      "label": "Watchtower Study",
+      "number": 103
+     },
+     {
+      "label": "Closing song",
+      "number": 109
      }
     ],
     "videos": []
